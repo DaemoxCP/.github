@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem in DaemoxCP Web
+    url: https://github.com/DaemoxCP/DaemoxCP-web/security/advisories/new
+    about: Reported in private, not in a public issue.
+  - name: A security problem in DaemoxCP Mail
+    url: https://github.com/DaemoxCP/DaemoxCP-mail/security/advisories/new
+    about: Reported in private, not in a public issue.

@@ -1,0 +1,34 @@
+name: Something does not work
+description: A defect in DaemoxCP Web or DaemoxCP Mail
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public: leave out your domains, your addresses, passwords, keys and sign-in codes.
+        A security problem is not for here: use *Report a vulnerability* in the repository's *Security* tab.
+  - type: input
+    id: panel_version
+    attributes:
+      label: The panel's version and build
+      description: On the Updates page.
+    validations:
+      required: true
+  - type: input
+    id: freebsd_version
+    attributes:
+      label: FreeBSD's version and architecture
+      description: The output of `freebsd-version -kru; uname -m`
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What you did, what you expected, what happened
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: The lines of the panel's log from that moment
+      description: Web, /var/db/daemoxcp-web/panel.log. Mail, /var/db/daemoxcp-mail/panel.log.
+      render: text
