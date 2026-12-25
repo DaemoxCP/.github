@@ -30,7 +30,7 @@
   </picture>
 </h3>
 
-**A complete mail server.** Postfix, Dovecot, Rspamd, ClamAV and Roundcube, with DKIM, SPF, DMARC and MTA-STS set up on Cloudflare, quotas, sending limits and diagnostics.
+**A complete mail server.** Postfix, Dovecot, Rspamd, ClamAV and Roundcube, with DKIM, SPF and DMARC written on Cloudflare with one button, or shown to copy for any other DNS, quotas, sending limits and diagnostics.
 
 [**DaemoxCP-mail**](https://github.com/DaemoxCP/DaemoxCP-mail) · [Install](https://github.com/DaemoxCP/DaemoxCP-mail#installation) · [Releases](https://github.com/DaemoxCP/DaemoxCP-mail/releases) · [Security](https://github.com/DaemoxCP/DaemoxCP-mail#security-model-who-runs-as-root-and-why)
 </td>
@@ -44,13 +44,14 @@
 ### How they work
 
 - **FreeBSD's own packages and tools**: `pkg`, `rc.d`, `pf`, jails, ZFS boot environments. Each service is the FreeBSD package, with its configuration where FreeBSD expects it.
-- **Tested before it is used**: every configuration a panel writes is checked by the program that reads it, and put back when it is refused.
+- **Tested before it is used**: what a panel writes for nginx, the firewall, PHP, Postfix or Dovecot is checked by the program that reads it, and put back when it is refused.
 - **Updates with a way back**: a boot environment first, then the update.
 - **Signed releases**: the panel checks the Ed25519 signature before it installs a new version.
 - **No passwords to sign in to the panels**: a passkey, a one-time code by email, or a code from the server's own console.
-- **SSH is never touched.**
+- **SSH's settings are never changed.** Only a ban by fail2ban concerns it: an address that gets a panel's sign-in wrong too many times is shut out of every port for a while.
+- **Cloudflare is recommended, not required.** Both panels work with it and do much by themselves there; without it, the guides say what changes.
 
-Web hosting and mail go on two servers, each with its own panel.
+They are two independent panels: install only the one you need, for your sites or for your mail. If you need both, each goes on a machine of its own, virtual ones included.
 
 ---
 
