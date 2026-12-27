@@ -43,12 +43,12 @@
 
 ### How they work
 
-- **FreeBSD's own packages and tools**: `pkg`, `rc.d`, `pf`, jails, ZFS boot environments. Each service is the FreeBSD package, with its configuration where FreeBSD expects it.
+- **FreeBSD's own packages and tools**: `pkg`, `rc.d`, `pf`, jails, ZFS boot environments. Each service is part of FreeBSD or one of its packages, with its configuration where FreeBSD expects it. Only Debezium, which is optional, comes from elsewhere.
 - **Tested before it is used**: what a panel writes for nginx, the firewall, PHP, Postfix or Dovecot is checked by the program that reads it, and put back when it is refused.
 - **Updates with a way back**: a boot environment first, then the update.
 - **Signed releases**: the panel checks the Ed25519 signature before it installs a new version.
 - **No passwords to sign in to the panels**: a passkey, a one-time code by email, or a code from the server's own console.
-- **SSH's settings are never changed.** Only a ban by fail2ban concerns it: an address that gets a panel's sign-in wrong too many times is shut out of every port for a while.
+- **SSH's settings are never changed.** Root's keys change only when you add or remove one yourself, on a page of DaemoxCP Mail. And a ban by fail2ban covers SSH too: an address that gets a panel's sign-in wrong too many times is shut out of every port for a while.
 - **Cloudflare is recommended, not required.** Both panels work with it and do much by themselves there; without it, the guides say what changes.
 
 They are two independent panels: install only the one you need, for your sites or for your mail. If you need both, each goes on a machine of its own, virtual ones included.
