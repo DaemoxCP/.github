@@ -53,6 +53,8 @@
 
 They are two independent panels: install only the one you need, for your sites or for your mail. If you need both, each goes on a machine of its own, virtual ones included.
 
+**On Telegram**: [the news](https://t.me/DaemoxCP) · [the group](https://t.me/DaemoxCPchat), to ask, to help and to say what is missing. Never post passwords, access codes, private keys or your server's address there.
+
 ---
 
 <sub>FreeBSD is a registered trademark of The FreeBSD Foundation. DaemoxCP is not affiliated with, sponsored or endorsed by The FreeBSD Foundation. Other names belong to their owners.</sub>
